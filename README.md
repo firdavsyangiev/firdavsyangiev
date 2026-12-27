@@ -4,6 +4,8 @@
   <img src="assets/header-light.svg" width="900" alt="Hey, I'm Ray — Full-Stack Developer. I design and build modern web applications. Passionate about clean code, real-world products, and continuous learning. Code. Build. Improve. Repeat.">
 </picture>
 
+### Portfolio: [portfolio.rayntspot.io](https://portfolio.rayntspot.io)
+
 <!-- snake:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/firdavsyangiev/firdavsyangiev/output/github-contribution-grid-snake-dark.svg">
